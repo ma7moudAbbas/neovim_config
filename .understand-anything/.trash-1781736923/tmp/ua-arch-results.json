@@ -1,0 +1,279 @@
+{
+  "byDirectory": {
+    "/": [
+      "config:.neoconf.json",
+      "document:README.md",
+      "config:lazy-lock.json",
+      "config:lazyvim.json",
+      "config:stylua.toml",
+      "file:init.lua"
+    ],
+    ".understand-anything": [
+      "file:.understand-anything/.understandignore"
+    ],
+    "lua/config": [
+      "file:lua/config/autocmds.lua",
+      "file:lua/config/keymaps.lua",
+      "file:lua/config/lazy.lua",
+      "file:lua/config/options.lua"
+    ],
+    "lua/plugins": [
+      "file:lua/plugins/lsp.lua",
+      "file:lua/plugins/odoo.lua",
+      "file:lua/plugins/python.lua",
+      "file:lua/plugins/render-markdown.lua",
+      "file:lua/plugins/snippets.lua"
+    ],
+    "snippets/odoo": [
+      "config:snippets/odoo/python.json",
+      "config:snippets/odoo/xml.json"
+    ]
+  },
+  "byType": {
+    "config": [
+      "config:.neoconf.json",
+      "config:lazy-lock.json",
+      "config:lazyvim.json",
+      "config:stylua.toml",
+      "config:snippets/odoo/python.json",
+      "config:snippets/odoo/xml.json"
+    ],
+    "document": [
+      "document:README.md"
+    ],
+    "file": [
+      "file:.understand-anything/.understandignore",
+      "file:init.lua",
+      "file:lua/config/autocmds.lua",
+      "file:lua/config/keymaps.lua",
+      "file:lua/config/lazy.lua",
+      "file:lua/config/options.lua",
+      "file:lua/plugins/lsp.lua",
+      "file:lua/plugins/odoo.lua",
+      "file:lua/plugins/python.lua",
+      "file:lua/plugins/render-markdown.lua",
+      "file:lua/plugins/snippets.lua"
+    ]
+  },
+  "depStats": {
+    "config:.neoconf.json": {
+      "outgoing": 2,
+      "incoming": 0
+    },
+    "document:README.md": {
+      "outgoing": 2,
+      "incoming": 0
+    },
+    "config:lazy-lock.json": {
+      "outgoing": 2,
+      "incoming": 0
+    },
+    "config:lazyvim.json": {
+      "outgoing": 1,
+      "incoming": 1
+    },
+    "config:stylua.toml": {
+      "outgoing": 1,
+      "incoming": 0
+    },
+    "file:.understand-anything/.understandignore": {
+      "outgoing": 0,
+      "incoming": 0
+    },
+    "file:init.lua": {
+      "outgoing": 0,
+      "incoming": 2
+    },
+    "file:lua/config/autocmds.lua": {
+      "outgoing": 0,
+      "incoming": 0
+    },
+    "file:lua/config/keymaps.lua": {
+      "outgoing": 0,
+      "incoming": 0
+    },
+    "file:lua/config/lazy.lua": {
+      "outgoing": 0,
+      "incoming": 3
+    },
+    "file:lua/config/options.lua": {
+      "outgoing": 0,
+      "incoming": 1
+    },
+    "file:lua/plugins/lsp.lua": {
+      "outgoing": 0,
+      "incoming": 1
+    },
+    "file:lua/plugins/odoo.lua": {
+      "outgoing": 0,
+      "incoming": 2
+    },
+    "file:lua/plugins/python.lua": {
+      "outgoing": 0,
+      "incoming": 0
+    },
+    "file:lua/plugins/render-markdown.lua": {
+      "outgoing": 0,
+      "incoming": 0
+    },
+    "file:lua/plugins/snippets.lua": {
+      "outgoing": 0,
+      "incoming": 2
+    },
+    "config:snippets/odoo/python.json": {
+      "outgoing": 2,
+      "incoming": 0
+    },
+    "config:snippets/odoo/xml.json": {
+      "outgoing": 2,
+      "incoming": 0
+    }
+  },
+  "byExt": {
+    ".json": [
+      "config:.neoconf.json",
+      "config:lazy-lock.json",
+      "config:lazyvim.json",
+      "config:snippets/odoo/python.json",
+      "config:snippets/odoo/xml.json"
+    ],
+    ".md": [
+      "document:README.md"
+    ],
+    ".toml": [
+      "config:stylua.toml"
+    ],
+    ".understandignore": [
+      "file:.understand-anything/.understandignore"
+    ],
+    ".lua": [
+      "file:init.lua",
+      "file:lua/config/autocmds.lua",
+      "file:lua/config/keymaps.lua",
+      "file:lua/config/lazy.lua",
+      "file:lua/config/options.lua",
+      "file:lua/plugins/lsp.lua",
+      "file:lua/plugins/odoo.lua",
+      "file:lua/plugins/python.lua",
+      "file:lua/plugins/render-markdown.lua",
+      "file:lua/plugins/snippets.lua"
+    ]
+  },
+  "tagFrequency": {
+    "neodev": 1,
+    "lsp-config": 1,
+    "lua-ls": 1,
+    "plugin-settings": 1,
+    "lazyvim": 3,
+    "starter-template": 1,
+    "documentation": 1,
+    "lazy-nvim": 2,
+    "plugin-lock": 1,
+    "dependency-pinning": 1,
+    "version-control": 1,
+    "metadata": 1,
+    "version-tracking": 1,
+    "stylua": 1,
+    "lua-formatter": 1,
+    "code-style": 1,
+    "indentation": 1,
+    "understand-anything": 1,
+    "ignore-patterns": 1,
+    "configuration": 1,
+    "entry-point": 1,
+    "neovim": 1,
+    "bootstrap": 2,
+    "autocmds": 1,
+    "placeholder": 3,
+    "template": 3,
+    "keymaps": 2,
+    "plugin-manager": 1,
+    "options": 1,
+    "lsp": 1,
+    "basedpyright": 1,
+    "mason": 1,
+    "python": 3,
+    "odoo": 6,
+    "development": 1,
+    "custom-commands": 1,
+    "testing": 1,
+    "dap": 1,
+    "debugging": 1,
+    "markdown": 1,
+    "rendering": 1,
+    "plugin-config": 1,
+    "snippets": 3,
+    "luasnip": 3,
+    "xml": 1
+  },
+  "fileStats": {
+    "totalNodes": 18,
+    "totalEdges": 12,
+    "totalImportEdges": 0,
+    "directoryCount": 5,
+    "typeCounts": {
+      "config": 6,
+      "document": 1,
+      "file": 11
+    },
+    "extCounts": {
+      ".json": 5,
+      ".md": 1,
+      ".toml": 1,
+      ".understandignore": 1,
+      ".lua": 10
+    },
+    "tagFrequency": {
+      "neodev": 1,
+      "lsp-config": 1,
+      "lua-ls": 1,
+      "plugin-settings": 1,
+      "lazyvim": 3,
+      "starter-template": 1,
+      "documentation": 1,
+      "lazy-nvim": 2,
+      "plugin-lock": 1,
+      "dependency-pinning": 1,
+      "version-control": 1,
+      "metadata": 1,
+      "version-tracking": 1,
+      "stylua": 1,
+      "lua-formatter": 1,
+      "code-style": 1,
+      "indentation": 1,
+      "understand-anything": 1,
+      "ignore-patterns": 1,
+      "configuration": 1,
+      "entry-point": 1,
+      "neovim": 1,
+      "bootstrap": 2,
+      "autocmds": 1,
+      "placeholder": 3,
+      "template": 3,
+      "keymaps": 2,
+      "plugin-manager": 1,
+      "options": 1,
+      "lsp": 1,
+      "basedpyright": 1,
+      "mason": 1,
+      "python": 3,
+      "odoo": 6,
+      "development": 1,
+      "custom-commands": 1,
+      "testing": 1,
+      "dap": 1,
+      "debugging": 1,
+      "markdown": 1,
+      "rendering": 1,
+      "plugin-config": 1,
+      "snippets": 3,
+      "luasnip": 3,
+      "xml": 1
+    },
+    "edgeTypes": {
+      "configures": 9,
+      "documents": 2,
+      "related": 1
+    }
+  }
+}

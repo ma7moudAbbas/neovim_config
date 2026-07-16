@@ -1,0 +1,23 @@
+{
+  "projectRoot": "/home/mahmoud/.config/nvim",
+  "files": [
+    {"path": ".neoconf.json", "language": "json", "fileCategory": "config"},
+    {"path": ".understand-anything/.understandignore", "language": "unknown", "fileCategory": "code"},
+    {"path": "init.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lazy-lock.json", "language": "json", "fileCategory": "config"},
+    {"path": "lazyvim.json", "language": "json", "fileCategory": "config"},
+    {"path": "lua/config/autocmds.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/config/keymaps.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/config/lazy.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/config/options.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/plugins/lsp.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/plugins/odoo.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/plugins/python.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/plugins/render-markdown.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "lua/plugins/snippets.lua", "language": "lua", "fileCategory": "code"},
+    {"path": "README.md", "language": "markdown", "fileCategory": "docs"},
+    {"path": "snippets/odoo/python.json", "language": "json", "fileCategory": "config"},
+    {"path": "snippets/odoo/xml.json", "language": "json", "fileCategory": "config"},
+    {"path": "stylua.toml", "language": "toml", "fileCategory": "config"}
+  ]
+}

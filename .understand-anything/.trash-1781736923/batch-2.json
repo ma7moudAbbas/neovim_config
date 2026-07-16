@@ -1,0 +1,185 @@
+{
+  "nodes": [
+    {
+      "id": "file:.understand-anything/.understandignore",
+      "type": "file",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Configuration file that defines ignore patterns for the Understand Anything code analysis system, excluding files and directories from knowledge graph generation.",
+      "tags": ["understand-anything", "ignore-patterns", "configuration"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:init.lua",
+      "type": "file",
+      "name": "init.lua",
+      "filePath": "init.lua",
+      "summary": "Neovim entry point that bootstraps lazy.nvim and LazyVim by requiring the config.lazy module.",
+      "tags": ["entry-point", "neovim", "bootstrap"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:lua/config/autocmds.lua",
+      "type": "file",
+      "name": "autocmds.lua",
+      "filePath": "lua/config/autocmds.lua",
+      "summary": "Template placeholder for custom Neovim autocommand definitions, showing the API for creating and removing autocmds.",
+      "tags": ["autocmds", "placeholder", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:lua/config/keymaps.lua",
+      "type": "file",
+      "name": "keymaps.lua",
+      "filePath": "lua/config/keymaps.lua",
+      "summary": "Template placeholder for custom Neovim keymap definitions with reference to default LazyVim keymaps.",
+      "tags": ["keymaps", "placeholder", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:lua/config/lazy.lua",
+      "type": "file",
+      "name": "lazy.lua",
+      "filePath": "lua/config/lazy.lua",
+      "summary": "Lazy.nvim plugin manager bootstrap script that clones the repository if missing, installs LazyVim, imports plugins, and configures performance settings with disabled runtime plugins.",
+      "tags": ["lazy-nvim", "plugin-manager", "bootstrap", "lazyvim"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:lua/config/options.lua",
+      "type": "file",
+      "name": "options.lua",
+      "filePath": "lua/config/options.lua",
+      "summary": "Template placeholder for custom Neovim option overrides with reference to default LazyVim options.",
+      "tags": ["options", "placeholder", "template"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:lua/plugins/lsp.lua",
+      "type": "file",
+      "name": "lsp.lua",
+      "filePath": "lua/plugins/lsp.lua",
+      "summary": "LSP server configuration that adds extra Python paths for basedpyright Odoo support and ensures ruff and debugpy are installed via mason.nvim.",
+      "tags": ["lsp", "basedpyright", "mason", "python", "odoo"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:lua/plugins/odoo.lua",
+      "type": "file",
+      "name": "odoo.lua",
+      "filePath": "lua/plugins/odoo.lua",
+      "summary": "Odoo development plugin that registers custom commands for running tests, opening a Python shell, and scaffolding modules, with buffer-local keymaps for Python and XML files.",
+      "tags": ["odoo", "development", "custom-commands", "testing"],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:lua/plugins/python.lua",
+      "type": "file",
+      "name": "python.lua",
+      "filePath": "lua/plugins/python.lua",
+      "summary": "Python plugin that configures nvim-dap for Python debugging with debugpy and adds keymaps for running, updating, and killing the Odoo server.",
+      "tags": ["python", "dap", "odoo", "debugging", "keymaps"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:lua/plugins/render-markdown.lua",
+      "type": "file",
+      "name": "render-markdown.lua",
+      "filePath": "lua/plugins/render-markdown.lua",
+      "summary": "Plugin configuration for render-markdown.nvim that enables Markdown rendering in Neovim with nvim-web-devicons as a dependency.",
+      "tags": ["markdown", "rendering", "plugin-config"],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:lua/plugins/snippets.lua",
+      "type": "file",
+      "name": "snippets.lua",
+      "filePath": "lua/plugins/snippets.lua",
+      "summary": "LuaSnip snippet engine configuration that loads custom VSCode-format snippets from the snippets directory alongside friendly-snippets.",
+      "tags": ["snippets", "luasnip", "odoo"],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:snippets/odoo/python.json",
+      "type": "config",
+      "name": "python.json",
+      "filePath": "snippets/odoo/python.json",
+      "summary": "Collection of 14 LuaSnip snippets for Odoo Python development covering model classes, field types, API decorators, and method overrides.",
+      "tags": ["snippets", "odoo", "python", "luasnip"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:snippets/odoo/xml.json",
+      "type": "config",
+      "name": "xml.json",
+      "filePath": "snippets/odoo/xml.json",
+      "summary": "Collection of 10 LuaSnip snippets for Odoo XML development covering view types, actions, menus, data templates, and security rules.",
+      "tags": ["snippets", "odoo", "xml", "luasnip"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:lua/plugins/odoo.lua/find_odoo_root",
+      "type": "function",
+      "name": "find_odoo_root",
+      "filePath": "lua/plugins/odoo.lua",
+      "summary": "Local function that searches candidate directories for an odoo-bin file to locate the Odoo installation root directory.",
+      "tags": ["odoo", "utility", "path-resolution"],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:lua/plugins/odoo.lua/run_odoo_tests",
+      "type": "function",
+      "name": "run_odoo_tests",
+      "filePath": "lua/plugins/odoo.lua",
+      "summary": "Local function that runs Odoo module tests by constructing and executing an odoo-bin command with test-tags in a Neovim terminal buffer.",
+      "tags": ["odoo", "testing", "terminal"],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:lua/plugins/python.lua/dap_config",
+      "type": "function",
+      "name": "dap_config",
+      "filePath": "lua/plugins/python.lua",
+      "summary": "Anonymous configuration function that sets up nvim-dap Python adapter with debugpy and defines a launch configuration for the current file.",
+      "tags": ["python", "dap", "debugging"],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:lua/plugins/odoo.lua",
+      "target": "function:lua/plugins/odoo.lua/find_odoo_root",
+      "type": "contains"
+    },
+    {
+      "source": "file:lua/plugins/odoo.lua",
+      "target": "function:lua/plugins/odoo.lua/run_odoo_tests",
+      "type": "contains"
+    },
+    {
+      "source": "file:lua/plugins/python.lua",
+      "target": "function:lua/plugins/python.lua/dap_config",
+      "type": "contains"
+    },
+    {
+      "source": "config:snippets/odoo/python.json",
+      "target": "file:lua/plugins/snippets.lua",
+      "type": "configures"
+    },
+    {
+      "source": "config:snippets/odoo/python.json",
+      "target": "file:lua/plugins/odoo.lua",
+      "type": "configures"
+    },
+    {
+      "source": "config:snippets/odoo/xml.json",
+      "target": "file:lua/plugins/snippets.lua",
+      "type": "configures"
+    },
+    {
+      "source": "config:snippets/odoo/xml.json",
+      "target": "file:lua/plugins/odoo.lua",
+      "type": "configures"
+    }
+  ]
+}

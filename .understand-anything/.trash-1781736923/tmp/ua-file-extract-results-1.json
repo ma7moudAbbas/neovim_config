@@ -1,0 +1,295 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 5,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".neoconf.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 15,
+      "nonEmptyLines": 15,
+      "sections": [
+        {
+          "heading": "neodev",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "neoconf",
+          "level": 1,
+          "line": 8
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 4,
+      "nonEmptyLines": 3,
+      "sections": [
+        {
+          "heading": "💤 LazyVim",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "lazy-lock.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 37,
+      "nonEmptyLines": 37,
+      "sections": [
+        {
+          "heading": "LazyVim",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "LuaSnip",
+          "level": 1,
+          "line": 3
+        },
+        {
+          "heading": "blink.cmp",
+          "level": 1,
+          "line": 4
+        },
+        {
+          "heading": "bufferline.nvim",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "catppuccin",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "conform.nvim",
+          "level": 1,
+          "line": 7
+        },
+        {
+          "heading": "flash.nvim",
+          "level": 1,
+          "line": 8
+        },
+        {
+          "heading": "friendly-snippets",
+          "level": 1,
+          "line": 9
+        },
+        {
+          "heading": "gitsigns.nvim",
+          "level": 1,
+          "line": 10
+        },
+        {
+          "heading": "grug-far.nvim",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "lazy.nvim",
+          "level": 1,
+          "line": 12
+        },
+        {
+          "heading": "lazydev.nvim",
+          "level": 1,
+          "line": 13
+        },
+        {
+          "heading": "lualine.nvim",
+          "level": 1,
+          "line": 14
+        },
+        {
+          "heading": "mason-lspconfig.nvim",
+          "level": 1,
+          "line": 15
+        },
+        {
+          "heading": "mason.nvim",
+          "level": 1,
+          "line": 16
+        },
+        {
+          "heading": "mini.ai",
+          "level": 1,
+          "line": 17
+        },
+        {
+          "heading": "mini.icons",
+          "level": 1,
+          "line": 18
+        },
+        {
+          "heading": "mini.pairs",
+          "level": 1,
+          "line": 19
+        },
+        {
+          "heading": "noice.nvim",
+          "level": 1,
+          "line": 20
+        },
+        {
+          "heading": "nui.nvim",
+          "level": 1,
+          "line": 21
+        },
+        {
+          "heading": "nvim-lint",
+          "level": 1,
+          "line": 22
+        },
+        {
+          "heading": "nvim-lspconfig",
+          "level": 1,
+          "line": 23
+        },
+        {
+          "heading": "nvim-treesitter",
+          "level": 1,
+          "line": 24
+        },
+        {
+          "heading": "nvim-treesitter-textobjects",
+          "level": 1,
+          "line": 25
+        },
+        {
+          "heading": "nvim-ts-autotag",
+          "level": 1,
+          "line": 26
+        },
+        {
+          "heading": "nvim-web-devicons",
+          "level": 1,
+          "line": 27
+        },
+        {
+          "heading": "persistence.nvim",
+          "level": 1,
+          "line": 28
+        },
+        {
+          "heading": "plenary.nvim",
+          "level": 1,
+          "line": 29
+        },
+        {
+          "heading": "render-markdown.nvim",
+          "level": 1,
+          "line": 30
+        },
+        {
+          "heading": "snacks.nvim",
+          "level": 1,
+          "line": 31
+        },
+        {
+          "heading": "todo-comments.nvim",
+          "level": 1,
+          "line": 32
+        },
+        {
+          "heading": "tokyonight.nvim",
+          "level": 1,
+          "line": 33
+        },
+        {
+          "heading": "trouble.nvim",
+          "level": 1,
+          "line": 34
+        },
+        {
+          "heading": "ts-comments.nvim",
+          "level": 1,
+          "line": 35
+        },
+        {
+          "heading": "which-key.nvim",
+          "level": 1,
+          "line": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 35
+      }
+    },
+    {
+      "path": "lazyvim.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 10,
+      "nonEmptyLines": 9,
+      "sections": [
+        {
+          "heading": "extras",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "install_version",
+          "level": 1,
+          "line": 5
+        },
+        {
+          "heading": "news",
+          "level": 1,
+          "line": 6
+        },
+        {
+          "heading": "version",
+          "level": 1,
+          "line": 9
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "stylua.toml",
+      "language": "toml",
+      "fileCategory": "config",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    }
+  ]
+}

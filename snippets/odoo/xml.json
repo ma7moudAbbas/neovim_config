@@ -1,0 +1,140 @@
+{
+  "Odoo XML record": {
+    "prefix": "record",
+    "body": [
+      "<record id=\"${1:model_${2:name}}\" model=\"${3:x_model}\">",
+      "    <field name=\"${4:name}\">${5:value}</field>",
+      "</record>"
+    ],
+    "description": "Odoo XML record"
+  },
+  "Odoo tree view": {
+    "prefix": "odoo_tree",
+    "body": [
+      "<record id=\"view_${1:model}_tree\" model=\"ir.ui.view\">",
+      "    <field name=\"name\">${2:Model}.tree</field>",
+      "    <field name=\"model\">${3:x_model}</field>",
+      "    <field name=\"arch\" type=\"xml\">",
+      "        <tree>",
+      "            <field name=\"${4:name}\"/>",
+      "        </tree>",
+      "    </field>",
+      "</record>"
+    ],
+    "description": "Odoo tree view"
+  },
+  "Odoo form view": {
+    "prefix": "odoo_form",
+    "body": [
+      "<record id=\"view_${1:model}_form\" model=\"ir.ui.view\">",
+      "    <field name=\"name\">${2:Model}.form</field>",
+      "    <field name=\"model\">${3:x_model}</field>",
+      "    <field name=\"arch\" type=\"xml\">",
+      "        <form>",
+      "            <sheet>",
+      "                <group>",
+      "                    <field name=\"${4:name}\"/>",
+      "                </group>",
+      "            </sheet>",
+      "        </form>",
+      "    </field>",
+      "</record>"
+    ],
+    "description": "Odoo form view"
+  },
+  "Odoo search view": {
+    "prefix": "odoo_search",
+    "body": [
+      "<record id=\"view_${1:model}_search\" model=\"ir.ui.view\">",
+      "    <field name=\"name\">${2:Model}.search</field>",
+      "    <field name=\"model\">${3:x_model}</field>",
+      "    <field name=\"arch\" type=\"xml\">",
+      "        <search>",
+      "            <field name=\"${4:name}\"/>",
+      "        </search>",
+      "    </field>",
+      "</record>"
+    ],
+    "description": "Odoo search view"
+  },
+  "Odoo kanban view": {
+    "prefix": "odoo_kanban",
+    "body": [
+      "<record id=\"view_${1:model}_kanban\" model=\"ir.ui.view\">",
+      "    <field name=\"name\">${2:Model}.kanban</field>",
+      "    <field name=\"model\">${3:x_model}</field>",
+      "    <field name=\"arch\" type=\"xml\">",
+      "        <kanban>",
+      "            <templates>",
+      "                <t t-name=\"kanban-box\">",
+      "                    <div class=\"oe_kanban_global_click\">",
+      "                        <field name=\"${4:name}\"/>",
+      "                    </div>",
+      "                </t>",
+      "            </templates>",
+      "        </kanban>",
+      "    </field>",
+      "</record>"
+    ],
+    "description": "Odoo kanban view"
+  },
+  "Odoo action window": {
+    "prefix": "odoo_action_window",
+    "body": [
+      "<record id=\"action_${1:model}\" model=\"ir.actions.act_window\">",
+      "    <field name=\"name\">${2:Action Name}</field>",
+      "    <field name=\"res_model\">${3:x_model}</field>",
+      "    <field name=\"view_mode\">${4:tree,form}</field>",
+      "</record>"
+    ],
+    "description": "Odoo window action"
+  },
+  "Odoo menu item": {
+    "prefix": "odoo_menu",
+    "body": [
+      "<menuitem id=\"menu_${1:name}\"",
+      "    name=\"${2:Menu Name}\"",
+      "    action=\"action_${3:model}\"",
+      "    parent=\"${4:menu_parent}\"",
+      "    sequence=\"${5:10}\"/>"
+    ],
+    "description": "Odoo menu item"
+  },
+  "Odoo XML data template": {
+    "prefix": "odoo_data",
+    "body": [
+      "<?xml version=\"1.0\" encoding=\"utf-8\"?>",
+      "<odoo>",
+      "",
+      "    ${1:<!-- records here -->}",
+      "",
+      "</odoo>"
+    ],
+    "description": "Odoo XML data file template"
+  },
+  "Odoo security record rule": {
+    "prefix": "odoo_record_rule",
+    "body": [
+      "<record id=\"rule_${1:model}_${2:rule}\" model=\"ir.rule\">",
+      "    <field name=\"name\">${3:Rule name}</field>",
+      "    <field name=\"model_id\" ref=\"model_${1:model}\"/>",
+      "    <field name=\"domain_force\">[('${4:field}', '=', ${5:value})]</field>",
+      "    <field name=\"groups\" eval=\"[(4, ref('${6:base.group_user}'))]\"/>",
+      "</record>"
+    ],
+    "description": "Odoo security record rule"
+  },
+  "Odoo server action": {
+    "prefix": "odoo_server_action",
+    "body": [
+      "<record id=\"action_${1:name}\" model=\"ir.actions.server\">",
+      "    <field name=\"name\">${2:Action Name}</field>",
+      "    <field name=\"model_id\" ref=\"model_${3:x_model}\"/>",
+      "    <field name=\"code\">",
+      "${4:# Python code here}",
+      "    </field>",
+      "</record>"
+    ],
+    "description": "Odoo server action"
+  }
+}

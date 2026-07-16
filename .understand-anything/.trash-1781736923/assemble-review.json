@@ -1,0 +1,29 @@
+{
+  "totalNodes": 21,
+  "totalEdges": 15,
+  "issues": [],
+  "warnings": [
+    {
+      "type": "orphan-node",
+      "detail": "4 nodes have no edges at all: file:.understand-anything/.understandignore (tool config, self-isolated), file:lua/config/autocmds.lua, file:lua/config/keymaps.lua, file:lua/plugins/render-markdown.lua (placeholder/config files with no inbound or outbound references)"
+    },
+    {
+      "type": "missing-edge-weight",
+      "detail": "All 15 edges lack a `weight` field (default weight may be implicit, but convention typically expects explicit weight or omit if unused)"
+    }
+  ],
+  "stats": {
+    "nodeTypes": {
+      "file": 11,
+      "config": 6,
+      "function": 3,
+      "document": 1
+    },
+    "edgeTypes": {
+      "configures": 9,
+      "contains": 3,
+      "documents": 2,
+      "related": 1
+    }
+  }
+}

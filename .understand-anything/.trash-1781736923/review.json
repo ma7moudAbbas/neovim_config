@@ -1,0 +1,27 @@
+{
+  "issues": [],
+  "warnings": [
+    "Node 'file:.understand-anything/.understandignore' has no edges (orphan)",
+    "Node 'file:lua/config/autocmds.lua' has no edges (orphan)",
+    "Node 'file:lua/config/keymaps.lua' has no edges (orphan)",
+    "Node 'file:lua/plugins/render-markdown.lua' has no edges (orphan)"
+  ],
+  "stats": {
+    "totalNodes": 21,
+    "totalEdges": 15,
+    "totalLayers": 7,
+    "tourSteps": 8,
+    "nodeTypes": {
+      "config": 6,
+      "document": 1,
+      "file": 11,
+      "function": 3
+    },
+    "edgeTypes": {
+      "configures": 9,
+      "documents": 2,
+      "related": 1,
+      "contains": 3
+    }
+  }
+}

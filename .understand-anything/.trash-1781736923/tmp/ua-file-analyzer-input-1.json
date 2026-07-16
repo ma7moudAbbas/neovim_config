@@ -1,0 +1,17 @@
+{
+  "projectRoot": "/home/mahmoud/.config/nvim",
+  "batchFiles": [
+    {"path": ".neoconf.json", "language": "json", "sizeLines": 15, "fileCategory": "config"},
+    {"path": "README.md", "language": "markdown", "sizeLines": 4, "fileCategory": "docs"},
+    {"path": "lazy-lock.json", "language": "json", "sizeLines": 37, "fileCategory": "config"},
+    {"path": "lazyvim.json", "language": "json", "sizeLines": 9, "fileCategory": "config"},
+    {"path": "stylua.toml", "language": "toml", "sizeLines": 2, "fileCategory": "config"}
+  ],
+  "batchImportData": {
+    ".neoconf.json": [],
+    "README.md": [],
+    "lazy-lock.json": [],
+    "lazyvim.json": [],
+    "stylua.toml": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "projectRoot": "/home/mahmoud/.config/nvim",
+  "sourceFilePaths": [".neoconf.json",".understand-anything/.understandignore","init.lua","lazy-lock.json","lazyvim.json","lua/config/autocmds.lua","lua/config/keymaps.lua","lua/config/lazy.lua","lua/config/options.lua","lua/plugins/lsp.lua","lua/plugins/odoo.lua","lua/plugins/python.lua","lua/plugins/render-markdown.lua","lua/plugins/snippets.lua","README.md","snippets/odoo/python.json","snippets/odoo/xml.json","stylua.toml"],
+  "gitCommitHash": ""
+}

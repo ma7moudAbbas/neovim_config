@@ -1,0 +1,153 @@
+{
+  "Odoo model": {
+    "prefix": "odoo_model",
+    "body": [
+      "from odoo import models, fields, api, _",
+      "",
+      "class ${1:ModelName}(models.Model):",
+      "    _name = '${2:x_model}'",
+      "    _description = '${3:Description}'",
+      "",
+      "    ${4:name} = fields.Char(string='${5:Name}')",
+      ""
+    ],
+    "description": "Odoo model class"
+  },
+  "Odoo model with inherit": {
+    "prefix": "odoo_inherit",
+    "body": [
+      "from odoo import models, fields, api, _",
+      "",
+      "class ${1:ModelName}(models.Model):",
+      "    _inherit = '${2:x_model}'",
+      "",
+      "    ${3:name} = fields.Char(string='${4:Name}')",
+      ""
+    ],
+    "description": "Odoo model inheriting from existing model"
+  },
+  "Odoo abstract model": {
+    "prefix": "odoo_abstract",
+    "body": [
+      "from odoo import models, fields, api, _",
+      "",
+      "class ${1:ModelName}(models.AbstractModel):",
+      "    _name = '${2:x_model}'",
+      "    _description = '${3:Description}'",
+      "",
+      "    ${4:name} = fields.Char(string='${5:Name}')",
+      ""
+    ],
+    "description": "Odoo abstract model class"
+  },
+  "Odoo transient model": {
+    "prefix": "odoo_transient",
+    "body": [
+      "from odoo import models, fields, api, _",
+      "",
+      "class ${1:ModelName}(models.TransientModel):",
+      "    _name = '${2:x_model}'",
+      "    _description = '${3:Description}'",
+      "",
+      "    ${4:name} = fields.Char(string='${5:Name}')",
+      ""
+    ],
+    "description": "Odoo transient (wizard) model class"
+  },
+  "Odoo Many2one": {
+    "prefix": "m2o",
+    "body": ["${1:field_name} = fields.Many2one('${2:related.model}', string='${3:Label}')"],
+    "description": "Many2one field"
+  },
+  "Odoo One2many": {
+    "prefix": "o2m",
+    "body": ["${1:field_name} = fields.One2many('${2:related.model}', '${3:inverse_field}', string='${4:Label}')"],
+    "description": "One2many field"
+  },
+  "Odoo Many2many": {
+    "prefix": "m2m",
+    "body": ["${1:field_name} = fields.Many2many('${2:related.model}', string='${3:Label}')"],
+    "description": "Many2many field"
+  },
+  "Odoo compute field": {
+    "prefix": "odoo_compute",
+    "body": [
+      "${1:field_name} = fields.${2:Char}(string='${3:Label}', compute='_compute_${1:field_name}', store=True)",
+      "",
+      "@api.depends('${4:dependency}')",
+      "def _compute_${1:field_name}(self):",
+      "    for rec in self:",
+      "        rec.${1:field_name} = ${5:value}",
+      ""
+    ],
+    "description": "Odoo computed field"
+  },
+  "Odoo @api.depends": {
+    "prefix": "odoo_depends",
+    "body": [
+      "@api.depends('${1:field}')",
+      "def _compute_${2:name}(self):",
+      "    for rec in self:",
+      "        ${3:pass}"
+    ],
+    "description": "@api.depends decorator"
+  },
+  "Odoo @api.constrains": {
+    "prefix": "odoo_constrains",
+    "body": [
+      "@api.constrains('${1:field}')",
+      "def _check_${1:field}(self):",
+      "    for rec in self:",
+      "        if ${2:condition}:",
+      "            raise ValidationError(_('${3:Error message}'))"
+    ],
+    "description": "@api.constrains decorator"
+  },
+  "Odoo @api.onchange": {
+    "prefix": "odoo_onchange",
+    "body": [
+      "@api.onchange('${1:field}')",
+      "def _onchange_${1:field}(self):",
+      "    ${2:pass}"
+    ],
+    "description": "@api.onchange decorator"
+  },
+  "Odoo action method": {
+    "prefix": "odoo_action",
+    "body": [
+      "def action_${1:do_something}(self):",
+      "    return {",
+      "        'type': 'ir.actions.act_window',",
+      "        'name': '${2:Action Name}',",
+      "        'res_model': '${3:self._name}',",
+      "        'view_mode': '${4:tree,form}',",
+      "        'target': '${5:current}',",
+      "    }"
+    ],
+    "description": "Odoo window action method"
+  },
+  "Odoo name_get": {
+    "prefix": "odoo_name_get",
+    "body": [
+      "def name_get(self):",
+      "    result = []",
+      "    for rec in self:",
+      "        name = f\"${1:{rec.name}}\"",
+      "        result.append((rec.id, name))",
+      "    return result"
+    ],
+    "description": "Odoo name_get override"
+  },
+  "Odoo name_search": {
+    "prefix": "odoo_name_search",
+    "body": [
+      "@api.model",
+      "def name_search(self, name='', args=None, operator='ilike', limit=100):",
+      "    args = args or []",
+      "    domain = [('${1:name}', operator, name)]",
+      "    records = self.search(domain + args, limit=limit)",
+      "    return records.name_get()"
+    ],
+    "description": "Odoo name_search override"
+  }
+}

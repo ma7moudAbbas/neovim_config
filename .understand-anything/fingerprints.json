@@ -1,0 +1,187 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "",
+  "generatedAt": "2026-06-17T22:55:15.071Z",
+  "files": {
+    ".neoconf.json": {
+      "filePath": ".neoconf.json",
+      "contentHash": "1819a5b64b71521f214b374bdb3b4dd7531a2b91b881c0803e0029811da7f3e4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 16,
+      "hasStructuralAnalysis": true
+    },
+    ".understand-anything/.understandignore": {
+      "filePath": ".understand-anything/.understandignore",
+      "contentHash": "646164bde90be0e8c6b6b5c49c14c4b13b3f2b5ec512b5f7c3df91fb35e8d309",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 24,
+      "hasStructuralAnalysis": false
+    },
+    "init.lua": {
+      "filePath": "init.lua",
+      "contentHash": "3b2d6e9976a515b7c8df08ed7c7f61a5751e9c08a6ff5579d621b87312c9e2c6",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3,
+      "hasStructuralAnalysis": false
+    },
+    "lazy-lock.json": {
+      "filePath": "lazy-lock.json",
+      "contentHash": "30c792e7e7518485995dae0bfd6640146d4fa987054f2f6144e68a0dad67df1d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 38,
+      "hasStructuralAnalysis": true
+    },
+    "lazyvim.json": {
+      "filePath": "lazyvim.json",
+      "contentHash": "c5e6e47a04e9afbf60e324cdbc6728357a63ef1eb10b68eb46539e57c02eb56b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 10,
+      "hasStructuralAnalysis": true
+    },
+    "lua/config/autocmds.lua": {
+      "filePath": "lua/config/autocmds.lua",
+      "contentHash": "ccb2b3a99fe03698bdacaf41b98a48126c70fa38eaa1970e14e7309c876a9635",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 9,
+      "hasStructuralAnalysis": false
+    },
+    "lua/config/keymaps.lua": {
+      "filePath": "lua/config/keymaps.lua",
+      "contentHash": "660a7d9a603a1b20b9ac13384ee21093f648646d8f4d575c52c5e5d9847f6764",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "lua/config/lazy.lua": {
+      "filePath": "lua/config/lazy.lua",
+      "contentHash": "14653a615b10689aa91915f45c284d07d5e7cb6c5f21fdbbf82c7664b9db4eb0",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 54,
+      "hasStructuralAnalysis": false
+    },
+    "lua/config/options.lua": {
+      "filePath": "lua/config/options.lua",
+      "contentHash": "30d51b75969f1f8c16964e4495c6477234bc031a713ffd24ffdf6e5a33cd1ef9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    },
+    "lua/plugins/lsp.lua": {
+      "filePath": "lua/plugins/lsp.lua",
+      "contentHash": "8c6d2f06e50acb3e5dede8e90d030d2a0382fd68db9b754aa1534be0b4464030",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 30,
+      "hasStructuralAnalysis": false
+    },
+    "lua/plugins/odoo.lua": {
+      "filePath": "lua/plugins/odoo.lua",
+      "contentHash": "a70f0c380ab61b9ec56ce9f5eb454f3519110325cfe53a6e0cc9bbb52798cc1e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 71,
+      "hasStructuralAnalysis": false
+    },
+    "lua/plugins/python.lua": {
+      "filePath": "lua/plugins/python.lua",
+      "contentHash": "836cf1ceb326225cd9d2a9b500a72534f9f3ffb94beb2f382b305518c28fa153",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 55,
+      "hasStructuralAnalysis": false
+    },
+    "lua/plugins/render-markdown.lua": {
+      "filePath": "lua/plugins/render-markdown.lua",
+      "contentHash": "6343741dfee85d361408b0a0427b6642d6cfe43182cc3edb27fcf519526c7fde",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 11,
+      "hasStructuralAnalysis": false
+    },
+    "lua/plugins/snippets.lua": {
+      "filePath": "lua/plugins/snippets.lua",
+      "contentHash": "a76b412819f96b35f1e0ea2e4792e2f91aba9a3c439368c10d38d469edd62927",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "9969960a98455417b5f3781772f01528a64bb450e5f9db57734713ae920bd84a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 5,
+      "hasStructuralAnalysis": true
+    },
+    "snippets/odoo/python.json": {
+      "filePath": "snippets/odoo/python.json",
+      "contentHash": "ff4cebd87a616bb13ff91d14aff458eaab1f378387efea52ca76487bf3e93eff",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 154,
+      "hasStructuralAnalysis": true
+    },
+    "snippets/odoo/xml.json": {
+      "filePath": "snippets/odoo/xml.json",
+      "contentHash": "c7a9a5db575346b63a9ea19d1f7069e7602bade4b5437efa4f78d2d2695f2e1e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 141,
+      "hasStructuralAnalysis": true
+    },
+    "stylua.toml": {
+      "filePath": "stylua.toml",
+      "contentHash": "59841fbcee7b707144c6a470e96e96e96062d7a59d2e45bac445984d863e1af2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

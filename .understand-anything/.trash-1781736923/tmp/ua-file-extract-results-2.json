@@ -1,0 +1,247 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 13,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 23,
+      "nonEmptyLines": 20,
+      "metrics": {}
+    },
+    {
+      "path": "init.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 2,
+      "nonEmptyLines": 2,
+      "metrics": {}
+    },
+    {
+      "path": "lua/config/autocmds.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 8,
+      "nonEmptyLines": 8,
+      "metrics": {}
+    },
+    {
+      "path": "lua/config/keymaps.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "metrics": {}
+    },
+    {
+      "path": "lua/config/lazy.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 53,
+      "nonEmptyLines": 52,
+      "metrics": {}
+    },
+    {
+      "path": "lua/config/options.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 3,
+      "nonEmptyLines": 3,
+      "metrics": {}
+    },
+    {
+      "path": "lua/plugins/lsp.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 29,
+      "metrics": {}
+    },
+    {
+      "path": "lua/plugins/odoo.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 64,
+      "metrics": {}
+    },
+    {
+      "path": "lua/plugins/python.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 54,
+      "nonEmptyLines": 54,
+      "metrics": {}
+    },
+    {
+      "path": "lua/plugins/render-markdown.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 10,
+      "nonEmptyLines": 10,
+      "metrics": {}
+    },
+    {
+      "path": "lua/plugins/snippets.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 12,
+      "metrics": {}
+    },
+    {
+      "path": "snippets/odoo/python.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 153,
+      "nonEmptyLines": 153,
+      "sections": [
+        {
+          "heading": "Odoo model",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "Odoo model with inherit",
+          "level": 1,
+          "line": 16
+        },
+        {
+          "heading": "Odoo abstract model",
+          "level": 1,
+          "line": 29
+        },
+        {
+          "heading": "Odoo transient model",
+          "level": 1,
+          "line": 43
+        },
+        {
+          "heading": "Odoo Many2one",
+          "level": 1,
+          "line": 57
+        },
+        {
+          "heading": "Odoo One2many",
+          "level": 1,
+          "line": 62
+        },
+        {
+          "heading": "Odoo Many2many",
+          "level": 1,
+          "line": 67
+        },
+        {
+          "heading": "Odoo compute field",
+          "level": 1,
+          "line": 72
+        },
+        {
+          "heading": "Odoo @api.depends",
+          "level": 1,
+          "line": 85
+        },
+        {
+          "heading": "Odoo @api.constrains",
+          "level": 1,
+          "line": 95
+        },
+        {
+          "heading": "Odoo @api.onchange",
+          "level": 1,
+          "line": 106
+        },
+        {
+          "heading": "Odoo action method",
+          "level": 1,
+          "line": 115
+        },
+        {
+          "heading": "Odoo name_get",
+          "level": 1,
+          "line": 129
+        },
+        {
+          "heading": "Odoo name_search",
+          "level": 1,
+          "line": 141
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 14
+      }
+    },
+    {
+      "path": "snippets/odoo/xml.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 140,
+      "nonEmptyLines": 140,
+      "sections": [
+        {
+          "heading": "Odoo XML record",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "Odoo tree view",
+          "level": 1,
+          "line": 11
+        },
+        {
+          "heading": "Odoo form view",
+          "level": 1,
+          "line": 26
+        },
+        {
+          "heading": "Odoo search view",
+          "level": 1,
+          "line": 45
+        },
+        {
+          "heading": "Odoo kanban view",
+          "level": 1,
+          "line": 60
+        },
+        {
+          "heading": "Odoo action window",
+          "level": 1,
+          "line": 81
+        },
+        {
+          "heading": "Odoo menu item",
+          "level": 1,
+          "line": 92
+        },
+        {
+          "heading": "Odoo XML data template",
+          "level": 1,
+          "line": 103
+        },
+        {
+          "heading": "Odoo security record rule",
+          "level": 1,
+          "line": 115
+        },
+        {
+          "heading": "Odoo server action",
+          "level": 1,
+          "line": 127
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 10
+      }
+    }
+  ]
+}

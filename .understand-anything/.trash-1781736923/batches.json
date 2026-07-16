@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 18,
+  "totalBatches": 2,
+  "exportsByPath": {
+    ".understand-anything/.understandignore": [],
+    "init.lua": [],
+    "lua/config/autocmds.lua": [],
+    "lua/config/keymaps.lua": [],
+    "lua/config/lazy.lua": [],
+    "lua/config/options.lua": [],
+    "lua/plugins/lsp.lua": [],
+    "lua/plugins/odoo.lua": [],
+    "lua/plugins/python.lua": [],
+    "lua/plugins/render-markdown.lua": [],
+    "lua/plugins/snippets.lua": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": ".neoconf.json",
+          "language": "json",
+          "sizeLines": 15,
+          "fileCategory": "config"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 4,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "lazy-lock.json",
+          "language": "json",
+          "sizeLines": 37,
+          "fileCategory": "config"
+        },
+        {
+          "path": "lazyvim.json",
+          "language": "json",
+          "sizeLines": 9,
+          "fileCategory": "config"
+        },
+        {
+          "path": "stylua.toml",
+          "language": "toml",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        ".neoconf.json": [],
+        "README.md": [],
+        "lazy-lock.json": [],
+        "lazyvim.json": [],
+        "stylua.toml": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": ".understand-anything/.understandignore",
+          "language": "unknown",
+          "sizeLines": 23,
+          "fileCategory": "code"
+        },
+        {
+          "path": "init.lua",
+          "language": "lua",
+          "sizeLines": 2,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/config/autocmds.lua",
+          "language": "lua",
+          "sizeLines": 8,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/config/keymaps.lua",
+          "language": "lua",
+          "sizeLines": 3,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/config/lazy.lua",
+          "language": "lua",
+          "sizeLines": 53,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/config/options.lua",
+          "language": "lua",
+          "sizeLines": 3,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/plugins/lsp.lua",
+          "language": "lua",
+          "sizeLines": 29,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/plugins/odoo.lua",
+          "language": "lua",
+          "sizeLines": 70,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/plugins/python.lua",
+          "language": "lua",
+          "sizeLines": 54,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/plugins/render-markdown.lua",
+          "language": "lua",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        },
+        {
+          "path": "lua/plugins/snippets.lua",
+          "language": "lua",
+          "sizeLines": 12,
+          "fileCategory": "code"
+        },
+        {
+          "path": "snippets/odoo/python.json",
+          "language": "json",
+          "sizeLines": 153,
+          "fileCategory": "config"
+        },
+        {
+          "path": "snippets/odoo/xml.json",
+          "language": "json",
+          "sizeLines": 140,
+          "fileCategory": "config"
+        }
+      ],
+      "batchImportData": {
+        ".understand-anything/.understandignore": [],
+        "init.lua": [],
+        "lua/config/autocmds.lua": [],
+        "lua/config/keymaps.lua": [],
+        "lua/config/lazy.lua": [],
+        "lua/config/options.lua": [],
+        "lua/plugins/lsp.lua": [],
+        "lua/plugins/odoo.lua": [],
+        "lua/plugins/python.lua": [],
+        "lua/plugins/render-markdown.lua": [],
+        "lua/plugins/snippets.lua": [],
+        "snippets/odoo/python.json": [],
+        "snippets/odoo/xml.json": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

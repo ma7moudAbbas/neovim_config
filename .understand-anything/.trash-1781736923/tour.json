@@ -1,0 +1,50 @@
+[
+  {
+    "order": 1,
+    "title": "Project Overview",
+    "description": "Start with the README to understand this is a LazyVim starter template with customizations for Python, Odoo, and LSP development.",
+    "nodeIds": ["document:README.md"]
+  },
+  {
+    "order": 2,
+    "title": "Entry Point & Bootstrap",
+    "description": "init.lua triggers the LazyVim bootstrap. Follow into lua/config/lazy.lua which clones lazy.nvim if missing, installs LazyVim, imports all plugins, and configures performance settings.",
+    "nodeIds": ["file:init.lua", "file:lua/config/lazy.lua"]
+  },
+  {
+    "order": 3,
+    "title": "Core Config Templates",
+    "description": "Three template files provide hooks for custom autocommands, keymaps, and vim options — the standard LazyVim extension points.",
+    "nodeIds": ["file:lua/config/autocmds.lua", "file:lua/config/keymaps.lua", "file:lua/config/options.lua"]
+  },
+  {
+    "order": 4,
+    "title": "LSP & Python Language Support",
+    "description": "lua/plugins/lsp.lua adds extra Python paths for basedpyright Odoo support and ensures ruff (linter) and debugpy (debugger) are installed via mason.nvim. The .neoconf.json at the root enables neodev for Lua LSP autocomplete.",
+    "nodeIds": ["file:lua/plugins/lsp.lua", "config:.neoconf.json"]
+  },
+  {
+    "order": 5,
+    "title": "Python Debugging & Odoo Server Workflow",
+    "description": "python.lua configures nvim-dap for Python debugging with debugpy and adds keymaps to run, update, and kill the Odoo server — tying the debugger to the daily Odoo dev loop.",
+    "nodeIds": ["file:lua/plugins/python.lua"]
+  },
+  {
+    "order": 6,
+    "title": "Odoo Custom Commands",
+    "description": "odoo.lua registers custom Neovim commands for Odoo development: running tests, opening a Python shell, and scaffolding new modules.",
+    "nodeIds": ["file:lua/plugins/odoo.lua"]
+  },
+  {
+    "order": 7,
+    "title": "Odoo Snippets",
+    "description": "LuaSnip loads 14 Python and 10 XML VSCode-format snippets from snippets/odoo/. These cover model classes, field types, API decorators, method overrides, view types, actions, menus, and security rules — accelerating Odoo development.",
+    "nodeIds": ["file:lua/plugins/snippets.lua", "config:snippets/odoo/python.json", "config:snippets/odoo/xml.json"]
+  },
+  {
+    "order": 8,
+    "title": "Root Config & Lock Files",
+    "description": "Project-level configuration: stylua.toml sets Lua formatting rules, lazy-lock.json pins 35 plugin commits, and lazyvim.json tracks LazyVim version and installed extras.",
+    "nodeIds": ["config:stylua.toml", "config:lazy-lock.json", "config:lazyvim.json"]
+  }
+]
