@@ -3,5 +3,8 @@
 -- Add any additional options here
 -- Stop double line when using Enter in insert mode
 vim.opt.formatoptions:remove({ "r", "o" })
--- Disable minipairs_disable
-vim.g.minipairs_disable = true
+-- Use basedpyright instead of pyright (set before the python extra loads)
+vim.g.lazyvim_python_lsp = "basedpyright"
+
+-- Desaple swap file
+vim.opt.swapfile = false
